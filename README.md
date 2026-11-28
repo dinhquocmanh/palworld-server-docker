@@ -43,3 +43,4 @@ A healthy container requires the Wine game process and the game-owned UDP socket
 - Anonymous DepotDownloader access is attempted by default. If Steam denies it, set `STEAM_USERNAME` and `STEAM_PASSWORD` in private `.env`; it is gitignored.
 - Direct edits to `data/server/Pal/Saved/Config/WindowsServer/PalWorldSettings.ini` are regenerated at each container start from `.env`.
 - `REST_API_ENABLED=true` exposes an administrative API. Restrict TCP 8212 at firewall/router if it is only needed privately.
+- WINEDLLOVERRIDES='dwmapi=n,b;d3d9=n,b'
