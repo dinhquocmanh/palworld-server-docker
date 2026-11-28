@@ -1,0 +1,26 @@
+services:
+  palworld-wine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: palworld-server-wine:local
+    container_name: palworld-wine
+    platform: linux/amd64
+    user: "1000:1000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+    ports:
+      - "${GAME_PORT:-8211}:8211/udp"
+      # 27015 is already used by SCUM on this host; retain this non-conflicting query port.
+      - "${QUERY_PORT:-27016}:27016/udp"
+      - "${QUERY_PORT:-27016}:27016/tcp"
+      - "${REST_API_PORT:-8212}:8212/tcp"
+    restart: unless-stopped
+    stop_grace_period: 60s
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "3"

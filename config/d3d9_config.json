@@ -1,0 +1,5 @@
+{
+    "load_dlls": [
+        "PalDefender.dll"
+    ]
+}

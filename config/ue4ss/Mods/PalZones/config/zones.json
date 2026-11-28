@@ -1,0 +1,4107 @@
+{
+  "global": {
+    "permissions": {
+      "Player": {
+        "world": [
+          "Build",
+          "Dismantle",
+          "Ride",
+          "SignEdit",
+          "PasswordEdit",
+          "Deteriorate"
+        ],
+        "damage": [
+          "Player",
+          "Otomo",
+          "BaseCampPal",
+          "PalMonster",
+          "WildNPC",
+          "Structure",
+          {
+            "DamageMultiplier": 1
+          }
+        ]
+      },
+      "Otomo": {
+        "damage": [
+          "Player",
+          "Otomo",
+          "BaseCampPal",
+          "PalMonster",
+          "WildNPC",
+          "Structure",
+          {
+            "DamageMultiplier": 1
+          }
+        ]
+      },
+      "BaseCampPal": {
+        "damage": [
+          "Player",
+          "Otomo",
+          "BaseCampPal",
+          "PalMonster",
+          "WildNPC",
+          "Structure",
+          {
+            "DamageMultiplier": 1
+          }
+        ]
+      },
+      "PalMonster": {
+        "damage": [
+          "Player",
+          "Otomo",
+          "BaseCampPal",
+          "PalMonster",
+          "WildNPC",
+          "Structure",
+          {
+            "DamageMultiplier": 1
+          }
+        ]
+      },
+      "WildNPC": {
+        "damage": [
+          "Player",
+          "Otomo",
+          "BaseCampPal",
+          "PalMonster",
+          "WildNPC",
+          "Structure",
+          {
+            "DamageMultiplier": 1
+          }
+        ]
+      }
+    }
+  },
+  "zones": [
+    {
+      "name": "the-end.",
+      "points": [
+        {
+          "x": "501894.48",
+          "y": "-742803.59"
+        },
+        {
+          "x": "507986.45",
+          "y": "-748185.69"
+        },
+        {
+          "x": "502061.37",
+          "y": "-755278.31"
+        },
+        {
+          "x": "496553.90",
+          "y": "-750021.18"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 80
+    },
+    {
+      "name": "Frostalion boss lv60",
+      "points": [
+        {
+          "x": "132221.48",
+          "y": "-16889.70"
+        },
+        {
+          "x": "122582.86",
+          "y": "10965.04"
+        },
+        {
+          "x": "90748.88",
+          "y": "-2829.69"
+        },
+        {
+          "x": "101360.21",
+          "y": "-30772.85"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "world tree",
+      "points": [
+        {
+          "x": "131358.94",
+          "y": "-244064.69"
+        },
+        {
+          "x": "146924.52",
+          "y": "-181109.87"
+        },
+        {
+          "x": "183008.35",
+          "y": "-168554.27"
+        },
+        {
+          "x": "207948.65",
+          "y": "-225850.24"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 70
+    },
+    {
+      "name": "Dao Neptilus",
+      "points": [
+        {
+          "x": "186899.74",
+          "y": "196442.24"
+        },
+        {
+          "x": "201050.27",
+          "y": "233755.35"
+        },
+        {
+          "x": "166381.49",
+          "y": "250908.77"
+        },
+        {
+          "x": "150815.91",
+          "y": "209351.51"
+        },
+        {
+          "x": "174518.04",
+          "y": "196088.56"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "bao ton 3",
+      "points": [
+        {
+          "x": "205374.18",
+          "y": "422993.15"
+        },
+        {
+          "x": "202101.87",
+          "y": "510882.33"
+        },
+        {
+          "x": "123920.24",
+          "y": "500271.97"
+        },
+        {
+          "x": "134886.89",
+          "y": "419633.21"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "Piedon boss",
+      "points": [
+        {
+          "x": "112603.64",
+          "y": "494272.97"
+        },
+        {
+          "x": "106412.78",
+          "y": "558642.51"
+        },
+        {
+          "x": "51225.75",
+          "y": "546263.75"
+        },
+        {
+          "x": "59892.94",
+          "y": "487729.91"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "Oasis Idle",
+      "points": [
+        {
+          "x": "-14927.95",
+          "y": "557581.48"
+        },
+        {
+          "x": "-28194.06",
+          "y": "596662.98"
+        },
+        {
+          "x": "-52780.60",
+          "y": "583400.03"
+        },
+        {
+          "x": "-42167.70",
+          "y": "551922.61"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 40
+    },
+    {
+      "name": "Dualiss boss",
+      "points": [
+        {
+          "x": "-127778.36",
+          "y": "574734.90"
+        },
+        {
+          "x": "-164215.96",
+          "y": "617706.87"
+        },
+        {
+          "x": "-202068.61",
+          "y": "575619.09"
+        },
+        {
+          "x": "-168284.24",
+          "y": "534061.84"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "dao bao ton 1",
+      "points": [
+        {
+          "x": "-399291.52",
+          "y": "161991.75"
+        },
+        {
+          "x": "-399645.28",
+          "y": "207439.47"
+        },
+        {
+          "x": "-439797.39",
+          "y": "224769.73"
+        },
+        {
+          "x": "-473935.52",
+          "y": "193822.84"
+        },
+        {
+          "x": "-458016.18",
+          "y": "143600.45"
+        },
+        {
+          "x": "-420517.30",
+          "y": "141655.22"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 20
+    },
+    {
+      "name": "Dao terraria",
+      "points": [
+        {
+          "x": "-483298.41",
+          "y": "-57839.34"
+        },
+        {
+          "x": "-476400.03",
+          "y": "-32020.79"
+        },
+        {
+          "x": "-506116.13",
+          "y": "-17343.12"
+        },
+        {
+          "x": "-517613.43",
+          "y": "-45283.74"
+        },
+        {
+          "x": "-503816.67",
+          "y": "-55894.11"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 40
+    },
+    {
+      "name": "Blazamut Boss",
+      "points": [
+        {
+          "x": "-242358.40",
+          "y": "-193126.17"
+        },
+        {
+          "x": "-260751.37",
+          "y": "-146790.04"
+        },
+        {
+          "x": "-300366.99",
+          "y": "-167305.27"
+        },
+        {
+          "x": "-279851.76",
+          "y": "-219654.49"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 50
+    },
+    {
+      "name": "dao bao ton 2",
+      "points": [
+        {
+          "x": "-127235.89",
+          "y": "-172077.59"
+        },
+        {
+          "x": "-162789.08",
+          "y": "-93560.90"
+        },
+        {
+          "x": "-216914.82",
+          "y": "-137770.75"
+        },
+        {
+          "x": "-192858.94",
+          "y": "-202847.65"
+        },
+        {
+          "x": "-146515.97",
+          "y": "-197188.78"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "Fly",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "Thuyen Dam",
+      "points": [
+        {
+          "x": "-193557.86",
+          "y": "-272752.19"
+        },
+        {
+          "x": "-205939.57",
+          "y": "-230310.73"
+        },
+        {
+          "x": "-238839.53",
+          "y": "-250470.42"
+        },
+        {
+          "x": "-227519.12",
+          "y": "-284069.91"
+        },
+        {
+          "x": "-219028.80",
+          "y": "-283716.23"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 35
+    },
+    {
+      "name": "wolipop-terra",
+      "points": [
+        {
+          "x": "-35072.01",
+          "y": "-257544.00"
+        },
+        {
+          "x": "-68679.50",
+          "y": "-220054.05"
+        },
+        {
+          "x": "-103702.04",
+          "y": "-256482.96"
+        },
+        {
+          "x": "-69740.79",
+          "y": "-290436.13"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 50
+    },
+    {
+      "name": "Duallith lv70",
+      "points": [
+        {
+          "x": "-520360.60",
+          "y": "-638102.38"
+        },
+        {
+          "x": "-535572.41",
+          "y": "-575854.91"
+        },
+        {
+          "x": "-598016.03",
+          "y": "-583269.66"
+        },
+        {
+          "x": "-590405.69",
+          "y": "-648005.38"
+        },
+        {
+          "x": "-546892.83",
+          "y": "-656493.67"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 60
+    },
+    {
+      "name": "Modron Boss lv70",
+      "points": [
+        {
+          "x": "-963271.96",
+          "y": "-401844.94"
+        },
+        {
+          "x": "-980606.35",
+          "y": "-297509.70"
+        },
+        {
+          "x": "-1065509.48",
+          "y": "-329340.79"
+        },
+        {
+          "x": "-1041099.83",
+          "y": "-424126.71"
+        },
+        {
+          "x": "-988742.90",
+          "y": "-443932.72"
+        },
+        {
+          "x": "-978130.00",
+          "y": "-428724.53"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 60
+    },
+    {
+      "name": "Scouring Islet",
+      "points": [
+        {
+          "x": "-446095.90",
+          "y": "321523.24"
+        },
+        {
+          "x": "-417912.09",
+          "y": "357517.14"
+        },
+        {
+          "x": "-457887.31",
+          "y": "390055.59"
+        },
+        {
+          "x": "-487833.79",
+          "y": "350173.83"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 30
+    },
+    {
+      "name": "Prixer Lux Boss",
+      "points": [
+        {
+          "x": "-382535.78",
+          "y": "-466554.44"
+        },
+        {
+          "x": "-371215.36",
+          "y": "-423051.94"
+        },
+        {
+          "x": "-405176.62",
+          "y": "-381671.53"
+        },
+        {
+          "x": "-443029.26",
+          "y": "-429771.84"
+        },
+        {
+          "x": "-422157.24",
+          "y": "-468322.83"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 60
+    },
+    {
+      "name": "Whalaska Boss",
+      "points": [
+        {
+          "x": "280062.44",
+          "y": "64671.11"
+        },
+        {
+          "x": "271218.36",
+          "y": "89428.62"
+        },
+        {
+          "x": "253530.21",
+          "y": "77049.86"
+        },
+        {
+          "x": "262020.52",
+          "y": "55475.46"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "Con bang",
+      "points": [
+        {
+          "x": "-98044.09",
+          "y": "78612.10"
+        },
+        {
+          "x": "-110601.49",
+          "y": "88604.22"
+        },
+        {
+          "x": "-116879.93",
+          "y": "78877.27"
+        },
+        {
+          "x": "-104676.59",
+          "y": "69327.58"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 70
+    },
+    {
+      "name": "PalZones",
+      "points": [
+        {
+          "x": "-758443.14",
+          "y": "-654725.28"
+        },
+        {
+          "x": "-767287.22",
+          "y": "-590002.06"
+        },
+        {
+          "x": "-834502.20",
+          "y": "-608039.68"
+        },
+        {
+          "x": "-821412.97",
+          "y": "-667457.71"
+        },
+        {
+          "x": "-775070.01",
+          "y": "-658969.42"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 65
+    },
+    {
+      "name": "anubis boss",
+      "points": [
+        {
+          "x": "-151385.72",
+          "y": "93672.77"
+        },
+        {
+          "x": "-176502.90",
+          "y": "114186.14"
+        },
+        {
+          "x": "-189238.37",
+          "y": "94026.45"
+        },
+        {
+          "x": "-163767.43",
+          "y": "76342.51"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "Dan khoan 2",
+      "points": [
+        {
+          "x": "-293952.24",
+          "y": "420825.65"
+        },
+        {
+          "x": "-319069.42",
+          "y": "392177.67"
+        },
+        {
+          "x": "-343479.07",
+          "y": "422594.04"
+        },
+        {
+          "x": "-320838.23",
+          "y": "457254.56"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "rip-whalaska-ignis.",
+      "points": [
+        {
+          "x": "-349178.44",
+          "y": "-291988.09"
+        },
+        {
+          "x": "-370578.57",
+          "y": "-310380.90"
+        },
+        {
+          "x": "-386497.15",
+          "y": "-285533.65"
+        },
+        {
+          "x": "-367926.05",
+          "y": "-269263.65"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 50
+    },
+    {
+      "name": "jormuntide.",
+      "points": [
+        {
+          "x": "-155345.51",
+          "y": "302953.42"
+        },
+        {
+          "x": "-146502.73",
+          "y": "325237.21"
+        },
+        {
+          "x": "-173118.71",
+          "y": "335051.52"
+        },
+        {
+          "x": "-186118.54",
+          "y": "316129.68"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "thap-bang",
+      "points": [
+        {
+          "x": "95789.79",
+          "y": "90727.30"
+        },
+        {
+          "x": "90925.71",
+          "y": "104078.57"
+        },
+        {
+          "x": "75096.35",
+          "y": "97270.33"
+        },
+        {
+          "x": "78722.15",
+          "y": "84095.72"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 50
+    },
+    {
+      "name": "paladius & necromus",
+      "points": [
+        {
+          "x": "205795.87",
+          "y": "360431.06"
+        },
+        {
+          "x": "186339.26",
+          "y": "336028.14"
+        },
+        {
+          "x": "165997.22",
+          "y": "364321.44"
+        },
+        {
+          "x": "190229.46",
+          "y": "380767.59"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "thap-sakura",
+      "points": [
+        {
+          "x": "-28717.21",
+          "y": "-119731.42"
+        },
+        {
+          "x": "-34818.37",
+          "y": "-116105.76"
+        },
+        {
+          "x": "-31281.33",
+          "y": "-110269.42"
+        },
+        {
+          "x": "-25799.25",
+          "y": "-114690.82"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "knocklem.",
+      "points": [
+        {
+          "x": "-222550.59",
+          "y": "-104698.44"
+        },
+        {
+          "x": "-242358.40",
+          "y": "-95501.95"
+        },
+        {
+          "x": "-251908.59",
+          "y": "-116370.90"
+        },
+        {
+          "x": "-229624.80",
+          "y": "-125567.38"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "thap-feybeak.",
+      "points": [
+        {
+          "x": "-890975.94",
+          "y": "-444436.93"
+        },
+        {
+          "x": "-898847.09",
+          "y": "-434180.37"
+        },
+        {
+          "x": "-886908.37",
+          "y": "-421712.49"
+        },
+        {
+          "x": "-877975.96",
+          "y": "-431173.51"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 60
+    },
+    {
+      "name": "thap-sunreach.",
+      "points": [
+        {
+          "x": "-777965.12",
+          "y": "-46069.48"
+        },
+        {
+          "x": "-786985.52",
+          "y": "-37493.17"
+        },
+        {
+          "x": "-781679.13",
+          "y": "-32806.79"
+        },
+        {
+          "x": "-776550.76",
+          "y": "-29181.33"
+        },
+        {
+          "x": "-771775.02",
+          "y": "-32718.39"
+        },
+        {
+          "x": "-768768.52",
+          "y": "-37670.53"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 1
+    },
+    {
+      "name": "feybeak-camp-1.",
+      "points": [
+        {
+          "x": "-548318.36",
+          "y": "-466191.02"
+        },
+        {
+          "x": "-474746.48",
+          "y": "-477863.48"
+        },
+        {
+          "x": "-482880.25",
+          "y": "-545067.34"
+        },
+        {
+          "x": "-570248.44",
+          "y": "-534457.23"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 75
+    },
+    {
+      "name": "feybeak-camp-2",
+      "points": [
+        {
+          "x": "-972417.77",
+          "y": "-561339.26"
+        },
+        {
+          "x": "-978784.57",
+          "y": "-490950.78"
+        },
+        {
+          "x": "-915470.31",
+          "y": "-479278.32"
+        },
+        {
+          "x": "-899553.32",
+          "y": "-548605.66"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 65
+    },
+    {
+      "name": "feybeak-camp-3",
+      "points": [
+        {
+          "x": "-850387.50",
+          "y": "-337086.52"
+        },
+        {
+          "x": "-910164.65",
+          "y": "-337793.95"
+        },
+        {
+          "x": "-908749.80",
+          "y": "-253610.74"
+        },
+        {
+          "x": "-845435.55",
+          "y": "-256440.43"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 75
+    },
+    {
+      "name": "nui-lua",
+      "points": [
+        {
+          "x": "-181873.83",
+          "y": "-60838.28"
+        },
+        {
+          "x": "-248009.04",
+          "y": "-272177.28"
+        },
+        {
+          "x": "-482881.84",
+          "y": "-188881.64"
+        },
+        {
+          "x": "-472270.51",
+          "y": "-54825.20"
+        },
+        {
+          "x": "-359083.01",
+          "y": "28650.59"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 30
+    },
+    {
+      "name": "nui-tuyet",
+      "points": [
+        {
+          "x": "87300.20",
+          "y": "-86659.18"
+        },
+        {
+          "x": "223478.91",
+          "y": "40676.76"
+        },
+        {
+          "x": "84824.84",
+          "y": "226819.17"
+        },
+        {
+          "x": "-121300.37",
+          "y": "153864.51"
+        },
+        {
+          "x": "-131647.76",
+          "y": "130254.16"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 45
+    },
+    {
+      "name": "dao-sakura",
+      "points": [
+        {
+          "x": "-53476.76",
+          "y": "45982.42"
+        },
+        {
+          "x": "-98044.34",
+          "y": "-37847.07"
+        },
+        {
+          "x": "-101935.16",
+          "y": "-100453.91"
+        },
+        {
+          "x": "-147917.58",
+          "y": "-123091.41"
+        },
+        {
+          "x": "-31729.54",
+          "y": "-253072.71"
+        },
+        {
+          "x": "91898.44",
+          "y": "-93025.98"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 50
+    },
+    {
+      "name": "dao-feybeak",
+      "points": [
+        {
+          "x": "-621906.12",
+          "y": "-33957.59"
+        },
+        {
+          "x": "-965343.55",
+          "y": "-401461.91"
+        },
+        {
+          "x": "-836348.03",
+          "y": "-603086.53"
+        },
+        {
+          "x": "-449645.54",
+          "y": "-475066.29"
+        },
+        {
+          "x": "-453537.33",
+          "y": "-222562.27"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 55
+    },
+    {
+      "name": "dao-sunreach",
+      "points": [
+        {
+          "x": "-803798.51",
+          "y": "-197453.32"
+        },
+        {
+          "x": "-925505.42",
+          "y": "-14971.43"
+        },
+        {
+          "x": "-787781.59",
+          "y": "111742.74"
+        },
+        {
+          "x": "-659029.88",
+          "y": "-64729.10"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 65
+    },
+    {
+      "name": "xa-mac.",
+      "points": [
+        {
+          "x": "-78156.41",
+          "y": "346102.25"
+        },
+        {
+          "x": "-137594.67",
+          "y": "368028.37"
+        },
+        {
+          "x": "-9970.49",
+          "y": "560278.32"
+        },
+        {
+          "x": "233382.81",
+          "y": "366798.24"
+        },
+        {
+          "x": "173394.80",
+          "y": "248495.66"
+        },
+        {
+          "x": "-22963.74",
+          "y": "200399.65"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 40
+    },
+    {
+      "name": "dao-bang",
+      "points": [
+        {
+          "x": "-537033.40",
+          "y": "135687.66"
+        },
+        {
+          "x": "-572369.56",
+          "y": "156341.45"
+        },
+        {
+          "x": "-601726.33",
+          "y": "105405.92"
+        },
+        {
+          "x": "-569582.93",
+          "y": "84055.19"
+        }
+      ],
+      "permissions": {
+        "Player": {
+          "world": [
+            "Build",
+            "Dismantle",
+            "Ride",
+            "SignEdit",
+            "PasswordEdit",
+            "Deteriorate"
+          ],
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "Otomo": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "BaseCampPal": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "PalMonster": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        },
+        "WildNPC": {
+          "damage": [
+            "Player",
+            "Otomo",
+            "BaseCampPal",
+            "PalMonster",
+            "WildNPC",
+            "Structure",
+            {
+              "DamageMultiplier": 1
+            }
+          ]
+        }
+      },
+      "levelRequirement": 40
+    }
+  ]
+}
